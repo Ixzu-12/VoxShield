@@ -18,3 +18,4 @@ pytest -v
 
 # 2. Run full training on real + ElevenLabs/Kokoro/Hume cloned speech
 python -m src.train --max-samples 1200 --epochs 15
+Important you have to run the train.py script to generate check points before running predict.py
