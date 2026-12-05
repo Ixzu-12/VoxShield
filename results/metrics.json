@@ -1,0 +1,124 @@
+{
+  "timestamp_utc": "2026-12-05T09:49:52.878397+00:00",
+  "dataset": "garystafford/deepfake-audio-detection",
+  "group_extraction_sources": [
+    "audio.path:prefix"
+  ],
+  "total_samples": 1866,
+  "train_samples": 1448,
+  "val_samples": 418,
+  "train_groups": 27,
+  "val_groups": 71,
+  "speaker_overlap_count": 6,
+  "device": "cuda",
+  "best_val_eer": 0.1436,
+  "final_val_accuracy": 0.8134,
+  "checkpoint": "checkpoints\\voxshield_m1.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7153,
+      "val_loss": 0.7191,
+      "val_accuracy": 0.4474,
+      "val_eer": 0.397
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7069,
+      "val_loss": 0.6504,
+      "val_accuracy": 0.7129,
+      "val_eer": 0.3233
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6737,
+      "val_loss": 0.626,
+      "val_accuracy": 0.7105,
+      "val_eer": 0.3061
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6296,
+      "val_loss": 0.6968,
+      "val_accuracy": 0.6675,
+      "val_eer": 0.2362
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6012,
+      "val_loss": 0.546,
+      "val_accuracy": 0.7536,
+      "val_eer": 0.2415
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5571,
+      "val_loss": 0.4958,
+      "val_accuracy": 0.7943,
+      "val_eer": 0.2345
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5075,
+      "val_loss": 0.4445,
+      "val_accuracy": 0.8158,
+      "val_eer": 0.1915
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.465,
+      "val_loss": 0.4433,
+      "val_accuracy": 0.8038,
+      "val_eer": 0.1888
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4793,
+      "val_loss": 0.4479,
+      "val_accuracy": 0.8086,
+      "val_eer": 0.1867
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.4458,
+      "val_loss": 0.4076,
+      "val_accuracy": 0.8349,
+      "val_eer": 0.1603
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.4067,
+      "val_loss": 0.3921,
+      "val_accuracy": 0.8421,
+      "val_eer": 0.1555
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.4165,
+      "val_loss": 0.3861,
+      "val_accuracy": 0.8421,
+      "val_eer": 0.1506
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.371,
+      "val_loss": 0.5189,
+      "val_accuracy": 0.811,
+      "val_eer": 0.1436
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.3851,
+      "val_loss": 0.3688,
+      "val_accuracy": 0.8445,
+      "val_eer": 0.1506
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.3965,
+      "val_loss": 0.4424,
+      "val_accuracy": 0.8134,
+      "val_eer": 0.1436
+    }
+  ]
+}
